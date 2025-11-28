@@ -2,7 +2,7 @@ name: CI - Test on PR
 
 on:
   pull_request:
-    branches: [ "main" ]
+    branches: [ "**" ]
 
 jobs:
   test:
