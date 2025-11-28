@@ -14,7 +14,7 @@ services:
       DB_PASSWORD: pw_mbti
       DB_NAME: db_mbti
     depends_on: 
-      - db
+      - postgres
 
   postgres:
     image: postgres:15-alpine
